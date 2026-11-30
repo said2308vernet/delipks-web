@@ -16,6 +16,46 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "lacteos-enteros-no-suben-colesterol-2026",
+    title: "Lácteos enteros bajo la lupa: lo que encontró un nuevo estudio de la Universidad de Toronto",
+    excerpt:
+      "Durante años la recomendación fue elegir lácteos bajos en grasa para proteger el peso y el colesterol. Un ensayo publicado en noviembre de 2026 en The Journal of Nutrition pone esa idea a prueba — y el resultado no es el esperado.",
+    image:
+      "https://images.unsplash.com/photo-1621939514649-280e2ee25f60?w=600&q=80&auto=format&fit=crop",
+    category: "Nutrición",
+    date: "2026-11-30",
+    content: `Elegir la versión "light" de la leche, el yogur o el queso es casi un reflejo automático para cualquiera que esté cuidando su peso o su colesterol. Es una recomendación que lleva décadas repitiéndose casi sin cuestionarse. Un ensayo clínico liderado por el investigador Harvey Anderson, de la Universidad de Toronto, y publicado en noviembre de 2026 en la revista The Journal of Nutrition, le pone números reales a esa suposición — y el resultado no es el que mucha gente esperaría.
+
+## El diseño del estudio
+
+El equipo reclutó a **74 adultos con sobrepeso u obesidad** y los dividió en distintos grupos durante 12 semanas: uno con bajo consumo de lácteos, y otros que incorporaron **tres porciones diarias de lácteos enteros** (leche, yogur o queso en su versión completa, no baja en grasa), ya fuera dentro de una dieta con restricción calórica o sin restricción. La idea era aislar el efecto de los lácteos enteros en sí mismos, más allá de si la persona estaba o no en proceso de bajar de peso.
+
+## Lo que encontraron
+
+El hallazgo central es, sobre todo, una ausencia: los grupos que comieron lácteos enteros todos los días **no mostraron diferencias significativas** en peso, composición corporal ni colesterol, comparados con el grupo de bajo consumo de lácteos. Es decir, la grasa láctea no disparó ninguno de los indicadores que tradicionalmente se usan para justificar evitarla. Tampoco se observó un aumento relevante en la resistencia a la insulina en quienes comieron lácteos enteros. Como beneficio adicional, estos grupos registraron una **mejor presión arterial** y una mayor ingesta de calcio, proteína y vitamina D — nutrientes que suelen quedar más bajos cuando se elige la versión descremada.
+
+## ¿Por qué la grasa láctea no se comportaría como otras grasas?
+
+Los propios autores plantean una explicación interesante: puede que lo que importa no sea tanto el contenido de grasa saturada de los lácteos, sino la **estructura completa del alimento** — la llamada matriz láctea, es decir, cómo esa grasa está empaquetada junto con proteína, calcio y otros componentes dentro del mismo producto. Esa combinación podría comportarse de forma distinta a como se comporta la misma cantidad de grasa saturada aislada, por ejemplo en un snack ultraprocesado.
+
+## Lo que este estudio no prueba todavía
+
+Conviene poner esto en contexto antes de sacar conclusiones definitivas. La muestra es pequeña (74 personas) y el seguimiento duró solo 12 semanas, así que no sabemos qué pasaría a más largo plazo. Además, no todos los estudios recientes apuntan en la misma dirección: un ensayo anterior en adultos con síndrome metabólico encontró que tanto los lácteos bajos en grasa como los enteros reducían la sensibilidad a la insulina frente a una dieta con poco lácteo, y que el grupo de lácteos enteros incluso ganó más peso. Los propios autores del estudio de Toronto son claros en que su trabajo no demuestra que los lácteos enteros sean superiores a los bajos en grasa — solo que, en su ensayo, no resultaron peores.
+
+## Qué hacer con esta información
+
+No se trata de cambiar de la noche a la mañana toda tu alacena a la versión entera, sino de relajar la idea de que el lácteo bajo en grasa es automáticamente la opción "correcta" en cualquier contexto. Si disfrutas más el yogur o la leche en su versión completa, esta evidencia sugiere que no tienes por qué sentir que estás saboteando tu salud al elegirla — siempre dentro de una alimentación donde los lácteos sean una porción razonable del total, no la mayoría de tus calorías diarias.
+
+## La idea de fondo
+
+Este estudio no da luz verde ilimitada a cualquier cantidad de grasa láctea, pero sí debilita la idea de que "bajo en grasa" es sinónimo de "más saludable" cuando se trata de lácteos. Como con tantos otros temas de nutrición, lo que parece importar más es el alimento completo y el patrón general de tu semana — no un solo nutriente aislado, visto fuera del contexto del producto del que viene.`,
+    sources: [
+      { name: "University of Toronto — Full-fat dairy shows benefits without raising body fat or cholesterol, study finds (2026)", url: "https://www.utoronto.ca/news/full-fat-dairy-shows-benefits-without-raising-body-fat-or-cholesterol-study-finds" },
+      { name: "ScienceDaily — Full-fat dairy and metabolic health, 12-week trial coverage (2026)", url: "https://sciencedaily.com/releases/2026/11/261105081000.htm" },
+      { name: "Newsweek — Years Told To Choose Low-Fat Dairy? New Research Disagrees (2026)", url: "https://www.newsweek.com/years-told-choose-low-fat-dairy-new-research-disagrees-12309201" },
+    ],
+  },
+  {
     slug: "oms-actividad-fisica-adolescentes-2026",
     title: "1 de cada 4 adolescentes no se mueve ni un día a la semana: el nuevo reporte global de la OMS",
     excerpt:
