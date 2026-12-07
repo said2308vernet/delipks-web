@@ -16,6 +16,50 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "cacahuates-cerebro-insulina-adultos-mayores-2026",
+    title: "Cacahuates todos los días: lo que un nuevo estudio encontró sobre el cerebro en la vejez",
+    excerpt:
+      "Un ensayo de 16 semanas de la Universidad de Maastricht encontró que comer 60 gramos de cacahuate al día cambia cómo el cerebro responde a la insulina en zonas clave para la memoria. Esto es lo que sí muestra el estudio — y lo que todavía no prueba.",
+    image:
+      "https://images.unsplash.com/photo-1621939514649-280e2ee25f60?w=600&q=80&auto=format&fit=crop",
+    category: "Nutrición",
+    date: "2026-12-07",
+    content: `El cacahuate es uno de esos alimentos que casi todos tenemos a la mano — barato, fácil de guardar y asociado desde hace años con beneficios para el corazón gracias a sus grasas saludables y su proteína. Un estudio publicado a finales de octubre de 2026 por investigadores del instituto NUTRIM, de la Universidad de Maastricht, en los Países Bajos, suma ahora una pregunta distinta: ¿qué le pasa al cerebro, específicamente a su forma de responder a la insulina, cuando comes cacahuate todos los días durante varios meses?
+
+## El diseño del estudio
+
+El equipo siguió a un grupo de adultos mayores sanos, de entre 60 y 75 años, durante 16 semanas, comparando un periodo en el que comían **60 gramos diarios de cacahuate tostado, sin sal y con cáscara** contra un periodo sin cacahuate en su alimentación. Para medir el efecto en el cerebro, los investigadores aplicaron insulina mediante un spray nasal y usaron resonancia magnética para observar los cambios en el flujo sanguíneo cerebral antes y después de cada periodo — una forma de ver, en tiempo casi real, qué tan bien responde el cerebro a esa hormona.
+
+## Lo que encontraron
+
+Tras las 16 semanas con cacahuate, los participantes mostraron una respuesta más favorable a la insulina en una zona del hemisferio derecho que incluye partes del **hipocampo** y regiones parahipocampales — áreas estrechamente relacionadas con la memoria. El estudio también reportó un aumento de alrededor de **4% en el flujo sanguíneo cerebral general**, publicado en la revista Food & Function.
+
+## ¿Por qué importa la insulina en el cerebro?
+
+El cerebro no solo depende del azúcar en sangre para funcionar: también responde directamente a la insulina, y esa respuesta tiende a deteriorarse con la edad y con el paso del tiempo cuando hay resistencia a la insulina en el resto del cuerpo. Una señalización de insulina saludable en zonas de memoria como el hipocampo se considera, en la investigación actual, un indicador relevante de buena salud metabólica y cerebral — razón por la que este hallazgo intriga a los científicos, más allá de si el cacahuate "sabe bien" como snack.
+
+## Esto no es lo mismo que "mejora la memoria"
+
+Aquí vale la pena ser precisos, porque es fácil simplificar de más. Este estudio en particular **no midió ni demostró una mejora directa en la memoria** — midió la respuesta del cerebro a la insulina. Es un trabajo distinto, aunque relacionado, con uno anterior del mismo equipo publicado en 2025 en Clinical Nutrition, donde 31 adultos sanos de edad similar mostraron un aumento de 3.6% en flujo sanguíneo cerebral y una mejora de 5.8% en pruebas de memoria verbal tras un periodo parecido de consumo de cacahuate. Son dos piezas de evidencia que apuntan en la misma dirección, pero ninguna por sí sola prueba que el cacahuate previene el deterioro cognitivo o la demencia.
+
+## Lo que este estudio no prueba todavía
+
+Conviene poner esto en contexto antes de cambiar hábitos de golpe. La muestra es pequeña, se trata de adultos sanos (no personas con deterioro cognitivo o diabetes), y el efecto se observó específicamente con cacahuate tostado, sin sal y con cáscara, en una porción de 60 gramos diarios — no hay garantía de que otras presentaciones (cacahuate salado, crema de cacahuate, porciones más pequeñas) produzcan el mismo resultado. Tampoco se puede descartar que parte del financiamiento de este tipo de investigación provenga de organizaciones vinculadas a la industria del cacahuate, aunque los propios investigadores afirman que esos financiadores no participaron en el diseño ni en el análisis del estudio.
+
+## Cómo llevarlo a tu semana
+
+Sin necesidad de esperar más evidencia, el cacahuate sin sal y con cáscara sigue siendo una opción razonable como snack dentro de una alimentación equilibrada: aporta proteína, grasas saludables y fibra en una porción práctica — un puñado generoso, similar a los 60 gramos usados en el estudio, es una cantidad cómoda de incorporar unas cuantas veces por semana, por ejemplo a media mañana o como parte de una colación antes de entrenar. Como con cualquier fruto seco, la porción importa si estás cuidando tus calorías totales del día, pero no hay razón para evitarlo pensando que es "poco saludable" — la evidencia disponible apunta más bien en sentido contrario.
+
+## La idea de fondo
+
+Este estudio no convierte al cacahuate en un superalimento para el cerebro, y los propios autores son los primeros en pedir cautela antes de sacar conclusiones grandes de una muestra pequeña. Lo que sí aporta es una pieza más dentro de un patrón que la ciencia viene documentando desde hace tiempo: lo que comes a diario, incluso algo tan sencillo como un puñado de cacahuates, puede tener efectos medibles en cómo funciona tu cerebro con el paso de los años — otra razón más para pensar en la alimentación completa de tu semana, no solo en platillos aislados.`,
+    sources: [
+      { name: "Maastricht University — Daily dose of nuts improves memory (2026)", url: "https://www.maastrichtuniversity.nl/news/daily-dose-nuts-improves-memory" },
+      { name: "ScienceDaily — Daily peanuts may change how the brain responds to insulin (2026)", url: "https://sciencedaily.com/releases/2026/10/261030003001.htm" },
+      { name: "PsyPost — Daily peanut consumption may improve brain insulin responsiveness in older adults (2026)", url: "https://www.psypost.org/daily-peanut-consumption-may-improve-brain-insulin-responsiveness-in-older-adults/" },
+    ],
+  },
+  {
     slug: "lacteos-enteros-no-suben-colesterol-2026",
     title: "Lácteos enteros bajo la lupa: lo que encontró un nuevo estudio de la Universidad de Toronto",
     excerpt:
