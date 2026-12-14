@@ -16,6 +16,46 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "comer-tarde-dormir-tarde-riesgo-metabolico-2026",
+    title: "Comer tarde y dormirte tarde: lo que un nuevo estudio descubrió sobre tu intestino y tu metabolismo",
+    excerpt:
+      "Un estudio publicado en noviembre de 2026 en la revista iScience encontró que la combinación de dormir tarde y cenar tarde se asocia con más señales de riesgo metabólico y con un intestino más permeable. Esto es lo que muestra — y lo que todavía no prueba.",
+    image:
+      "https://images.unsplash.com/photo-1512418490979-92798cec1380?w=600&q=80&auto=format&fit=crop",
+    category: "Bienestar",
+    date: "2026-12-14",
+    content: `Cada vez hay más evidencia de que no solo importa qué comes, sino cuándo comes y cuándo duermes — un campo que la ciencia llama cronobiología nutricional. Un estudio publicado en noviembre de 2026 en la revista iScience, liderado por el investigador Faraz Bishehsari con equipos de UTHealth Houston y Rush University, suma ahora un hallazgo concreto: la combinación de acostarte tarde y cenar tarde parece dejar huella tanto en tu metabolismo como en tu intestino.
+
+## El diseño del estudio
+
+El equipo trabajó con adultos con obesidad y los clasificó según dos variables: su **cronotipo** (si funcionan mejor temprano por la mañana o ya entrada la noche) y el horario en el que solían hacer su última comida del día. Con esa información, buscaron ver cómo se relacionaban ambos factores con marcadores de riesgo metabólico y con la salud de la barrera intestinal — la capa que normalmente mantiene contenido lo que hay dentro del tracto digestivo.
+
+## Lo que encontraron
+
+Los participantes con un cronotipo nocturno mostraron, en conjunto, más probabilidad de presentar rasgos asociados al síndrome metabólico que quienes tienen un cronotipo matutino. Pero el dato más interesante apareció al cruzar las dos variables: el mayor riesgo metabólico se concentró específicamente en quienes, además de ser "personas de la noche", también cenaban tarde. Comer tarde por sí solo, sin el cronotipo nocturno de por medio, no mostró esa misma asociación con mayor carga de síndrome metabólico — es la combinación de ambos factores la que parece pesar más.
+
+## La pista del intestino permeable
+
+Al profundizar en los mecanismos, los investigadores encontraron que las personas con mayor riesgo metabólico también mostraban signos de lo que se conoce como **intestino permeable**: una condición en la que sustancias que normalmente quedan contenidas dentro del tracto digestivo logran filtrarse hacia el torrente sanguíneo. El equipo también observó menor diversidad del microbioma intestinal en quienes tenían cronotipo nocturno, y una reducción específica de una familia de bacterias llamada Oscillospiraceae asociada a ese cronotipo, sin importar el horario de sus comidas. Para los autores, esto sugiere que el microbioma podría ser una de las vías por las que el desajuste entre tu reloj interno y tus horarios reales se traduce en más riesgo metabólico.
+
+## Lo que este estudio no prueba todavía
+
+Conviene leer esto con cautela antes de sacar conclusiones grandes. Es un estudio **observacional**, hecho en adultos que ya vivían con obesidad, así que no prueba que dormir tarde o cenar tarde por sí solos *causen* el deterioro metabólico — solo muestra que están asociados, y de forma más marcada cuando ambos hábitos coinciden en la misma persona. Tampoco queda claro todavía si cambiar el horario de tus comidas o de tu sueño revertiría ese riesgo; comprobar eso requeriría un ensayo distinto, diseñado para probar causa y efecto, que los propios autores señalan como el siguiente paso de esta línea de investigación.
+
+## Cómo aplicarlo esta semana
+
+No hace falta convertirte de la noche a la mañana en una "persona matutina" si tu cronotipo natural es otro. Lo más accionable de este estudio es más modesto: si sueles acostarte tarde, vale la pena poner atención a qué tan tarde cae tu última comida del día. Adelantar la cena un par de horas respecto a la hora de dormir — en vez de comer justo antes de acostarte — es un ajuste razonable y alcanzable, sobre todo si ya identificas que tiendes a ser "nocturno" en tus hábitos. Tener la cena de la semana ya resuelta y lista para servir, en lugar de improvisar algo pesado a última hora, hace mucho más fácil respetar ese margen entre comer y dormir.
+
+## La idea de fondo
+
+Este estudio no dice que dormir tarde sea, por sí solo, una sentencia de mal metabolismo, ni que cenar tarde una sola vez tenga consecuencias serias. Lo que sí aporta es una pieza más dentro de un patrón que la ciencia del ritmo circadiano viene documentando desde hace años: el reloj interno de tu cuerpo y los horarios reales de tu vida diaria —incluido cuándo comes— interactúan de formas que todavía estamos entendiendo, y cerrar esa brecha entre ambos parece ser tan relevante para tu salud metabólica como la calidad de lo que pones en el plato.`,
+    sources: [
+      { name: "News-Medical — Late night eating and sleep habits damage gut health, increase metabolic disease risk (2026)", url: "https://www.news-medical.net/news/20261109/Late-night-eating-and-sleep-habits-damage-gut-health-increase-metabolic-disease-risk.aspx" },
+      { name: "Newswise — Eating and sleeping late linked to higher health risks, study finds (2026)", url: "https://www.newswise.com/articles/eating-and-sleeping-late-linked-to-higher-health-risks-study-finds/" },
+      { name: "SciTechDaily — Eating Late at Night Could Be Disrupting Your Body in Unexpected Ways (2026)", url: "https://scitechdaily.com/eating-late-at-night-could-be-disrupting-your-body-in-unexpected-ways/" },
+    ],
+  },
+  {
     slug: "cacahuates-cerebro-insulina-adultos-mayores-2026",
     title: "Cacahuates todos los días: lo que un nuevo estudio encontró sobre el cerebro en la vejez",
     excerpt:
