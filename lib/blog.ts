@@ -16,6 +16,46 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "dieta-vegetal-calidad-ultraprocesados-corazon-2026",
+    title: "Calidad de la dieta vs. ultraprocesados: lo que un nuevo estudio de Harvard encontró sobre tu corazón",
+    excerpt:
+      "Un estudio de Harvard publicado el 13 de diciembre de 2026 en la European Heart Journal, con más de 203 mil adultos, encontró que lo que más predice tu riesgo cardiovascular no es si tu dieta tiene ultraprocesados, sino qué tan saludable es en conjunto.",
+    image:
+      "https://images.unsplash.com/photo-1621939514649-280e2ee25f60?w=600&q=80&auto=format&fit=crop",
+    category: "Nutrición",
+    date: "2026-12-21",
+    content: `Durante los últimos años, la conversación sobre alimentación saludable se ha concentrado casi por completo en una sola pregunta: ¿qué tan procesado está lo que comes? Un estudio publicado el 13 de diciembre de 2026 en la revista European Heart Journal, liderado por la investigadora Xiaowen Wang del Harvard T.H. Chan School of Public Health, le pone un matiz importante a esa pregunta — y sugiere que el nivel de procesamiento, por sí solo, no es la variable que más debería preocuparte.
+
+## El diseño del estudio
+
+El equipo analizó datos de más de 203,000 adultos provenientes de tres de las cohortes más grandes y longevas en investigación de salud en Estados Unidos: los Nurses' Health Studies I y II, y el Health Professionals Follow-Up Study. A partir de cuestionarios de alimentación repetidos durante años, los investigadores clasificaron la dieta de cada participante en dos dimensiones distintas: qué tan saludable era en términos de calidad nutricional (un patrón de alimentación basada en plantas, saludable o poco saludable) y qué proporción de esa dieta provenía de alimentos **ultraprocesados**.
+
+## Lo que encontraron
+
+El hallazgo central es, en el fondo, una separación de variables que antes solían mezclarse. Quienes siguieron una dieta vegetal saludable mostraron menor riesgo de enfermedad cardíaca, diabetes tipo 2 y muerte prematura — sin importar si esa dieta incluía una proporción alta o baja de ultraprocesados. En el otro extremo, quienes llevaban una dieta vegetal poco saludable mostraron mayor riesgo de estas mismas condiciones, también sin importar el nivel de procesamiento de los alimentos que la componían. En números: la adherencia estricta a un patrón de alimentación vegetal saludable se asoció con alrededor de **18% menos riesgo** de enfermedad cardíaca, **33% menos riesgo** de diabetes tipo 2 y **11% menos riesgo** de muerte prematura.
+
+## ¿Por qué importa separar "procesado" de "saludable"?
+
+Según la propia autora principal del estudio, buena parte del vínculo que investigaciones anteriores encontraron entre ultraprocesados y peores resultados de salud podría explicarse, al menos en parte, por la calidad general de la dieta — no necesariamente por el procesamiento en sí mismo. Es decir, muchos alimentos ultraprocesados también suelen ser pobres en fibra, vegetales y proteína de calidad, y ricos en azúcar, sodio y grasas poco saludables. El estudio sugiere que podría ser esa combinación de nutrientes, más que la simple etiqueta de "ultraprocesado", la que realmente pesa en el riesgo cardiovascular.
+
+## Lo que este estudio no prueba todavía
+
+Conviene leer esto con cautela antes de sacar conclusiones extremas. Es un estudio **observacional**, basado en cuestionarios de autoinforme sobre alimentación — un método con limitaciones conocidas, como la memoria imprecisa o el sesgo al reportar lo que realmente se come. Los propios investigadores piden desarrollar métodos más precisos para medir el consumo de ultraprocesados en el futuro, y son claros en que este hallazgo no reemplaza evidencia previa que vincula ciertos ultraprocesados específicos — como embutidos, bebidas azucaradas o snacks fritos — con mayor riesgo cardiovascular. Lo que aporta es un matiz: ese riesgo parece estar más ligado al tipo de alimento ultraprocesado y a la calidad nutricional general, que al simple hecho de estar procesado.
+
+## Cómo aplicarlo esta semana
+
+La recomendación práctica que se desprende de este estudio no es "los ultraprocesados ya no importan", sino algo más útil: en vez de revisar obsesivamente si un producto está procesado, pon atención a si tu semana incluye suficientes vegetales, legumbres, frutas y granos enteros — la base de un patrón de alimentación vegetal saludable, según la definición que usó este estudio. Un yogur natural, un pan integral empacado o unas legumbres en lata son técnicamente procesados, pero construyen una dieta de mejor calidad que saltarte comidas o depender de snacks fritos y refrescos, aunque en otros momentos del día comas "menos procesado".
+
+## La idea de fondo
+
+Este estudio no absuelve a los ultraprocesados de forma general, y la evidencia sobre productos específicos — como carnes procesadas y bebidas azucaradas — sigue siendo sólida. Lo que sí aporta es una advertencia útil: obsesionarte con evitar cualquier alimento envasado puede llevarte, paradójicamente, a una dieta de peor calidad si eso te aleja de opciones prácticas y nutritivas. Como en casi todo lo que la ciencia de la nutrición viene repitiendo, lo que más pesa en tu salud a largo plazo sigue siendo el patrón completo de lo que comes en la semana — no una sola etiqueta en el empaque.`,
+    sources: [
+      { name: "Harvard T.H. Chan School of Public Health — Overall diet quality, regardless of food processing levels, linked with better health outcomes (2026)", url: "https://hsph.harvard.edu/news/overall-diet-quality-regardless-of-food-processing-levels-linked-with-better-health-outcomes/" },
+      { name: "European Society of Cardiology — Healthy diet, even with certain ultra-processed foods, linked to lower heart disease (2026)", url: "https://www.escardio.org/news/press/press-releases/healthy-diet-even-with-certain-ultra-processed-foods-linked-to-lower-heart-disease/" },
+      { name: "News-Medical.net — Diet quality matters more than food processing for heart health (2026)", url: "https://news-medical.net/news/20261213/Diet-quality-matters-more-than-food-processing-for-heart-health.aspx" },
+    ],
+  },
+  {
     slug: "comer-tarde-dormir-tarde-riesgo-metabolico-2026",
     title: "Comer tarde y dormirte tarde: lo que un nuevo estudio descubrió sobre tu intestino y tu metabolismo",
     excerpt:
