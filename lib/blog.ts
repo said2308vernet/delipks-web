@@ -16,6 +16,46 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "frutos-secos-microbiota-diabetes-tipo-2-2026",
+    title: "Frutos secos y diabetes tipo 2: lo que un nuevo estudio de Harvard encontró en tu microbiota",
+    excerpt:
+      "Un estudio publicado el 15 de diciembre de 2026 en la revista Gut, liderado por investigadores de Harvard, identificó ocho especies de bacterias intestinales ligadas al consumo de frutos secos de árbol — una de ellas asociada a un menor riesgo de diabetes tipo 2.",
+    image:
+      "https://images.unsplash.com/photo-1621939514649-280e2ee25f60?w=600&q=80&auto=format&fit=crop",
+    category: "Nutrición",
+    date: "2026-12-28",
+    content: `Durante años, la recomendación de comer un puñado de frutos secos al día ha circulado casi como un cliché de nutrición saludable, sin que quedara del todo claro por qué funciona más allá de sus grasas saludables y su fibra. Un estudio publicado el 15 de diciembre de 2026 en la revista Gut, liderado por el investigador Qi Sun del Harvard T.H. Chan School of Public Health, le pone ahora un mecanismo concreto a esa recomendación: buena parte del beneficio parece pasar por tu microbiota intestinal.
+
+## El diseño del estudio
+
+El equipo combinó tres tipos de datos que pocas veces se ven juntos en un mismo trabajo: registros de alimentación de siete días, análisis metagenómico de muestras de heces y metabolómica de plasma sanguíneo, en 7,738 adultos de distintas cohortes estadounidenses — entre ellas la cohorte de microbioma del Nurses' Health Study y el Hispanic Community Health Study/Study of Latinos, lo que permitió incluir tanto a mujeres como a población hispana/latina, dos grupos que suelen estar subrepresentados en este tipo de investigación.
+
+## Lo que encontraron
+
+Los investigadores identificaron **ocho especies de bacterias intestinales** cuya abundancia se relacionaba específicamente con el consumo de frutos secos de árbol (nuez, almendra, avellana, pistache, entre otros) — no así con el cacahuate, que botánicamente es una leguminosa y no un fruto seco de árbol. De esas ocho, una destacó por encima del resto: **Maccoyibacter intestinihominis**. Por cada incremento de una desviación estándar en la abundancia de esta bacteria, el riesgo de desarrollar diabetes tipo 2 fue entre 29% y 34% menor, según la cohorte analizada — cifras que varios medios resumieron de forma más simplificada como "hasta 39% menos riesgo". Quienes comían más frutos secos de árbol también mostraron, en promedio, menor ganancia de peso con el tiempo y un perfil de biomarcadores cardiometabólicos más favorable.
+
+## ¿Por qué el cacahuate no se comportó igual?
+
+Este es uno de los hallazgos más interesantes del estudio: el patrón de bacterias asociado a los frutos secos de árbol no apareció con el consumo de cacahuate. Los investigadores apuntan a una hipótesis todavía no comprobada del todo: los frutos secos de árbol —particularmente la nuez— son ricos en compuestos llamados **elagitaninos**, que ciertas bacterias intestinales transforman en moléculas conocidas como urolitinas, asociadas en otras investigaciones con beneficios antiinflamatorios y metabólicos. Esto no convierte al cacahuate en una mala opción: los propios autores aclaran que también mostró cierta relación con biomarcadores favorables, solo que a través de una vía distinta a la que este estudio pudo capturar con precisión.
+
+## Lo que este estudio no prueba todavía
+
+Como con la mayoría de los estudios de este tipo, conviene leer esto con cautela. Es un estudio **observacional**: muestra asociación, no causa y efecto directo. Tampoco fue posible distinguir con precisión entre los distintos tipos de frutos secos de árbol (nuez vs. almendra vs. pistache, por ejemplo) ni entre formas de preparación —tostado, salado, crudo—, así que no se puede afirmar con certeza que un fruto seco específico sea mejor que otro a partir de este trabajo. Una especialista en nutrición citada en la cobertura periodística de este estudio fue clara en un punto: no conviene presentar los frutos secos como una forma garantizada de prevenir la diabetes por sí solos.
+
+## Cómo aplicarlo esta semana
+
+La recomendación práctica es sencilla y no depende de resolver primero todas las preguntas que deja abiertas este estudio: un puñado de frutos secos de árbol sin sal —nuez, almendra, pistache o avellana— como snack entre comidas, o integrado a tu desayuno sobre avena, yogur o una ensalada, sigue siendo una opción respaldada por evidencia consistente, no solo por esta investigación puntual. La porción importa: un puñado de alrededor de 30 gramos es suficiente para sumar grasas saludables y fibra sin disparar tus calorías del día.
+
+## La idea de fondo
+
+Este estudio no convierte a los frutos secos en un tratamiento para la diabetes, y los propios investigadores piden evitar esa lectura. Lo que sí aporta es una pieza más dentro de un patrón que la ciencia de la nutrición viene repitiendo desde hace años: lo que comes no solo te nutre directamente a ti, también alimenta a la comunidad de bacterias que vive en tu intestino — y esa comunidad, a su vez, parece influir en tu riesgo metabólico a largo plazo de formas que apenas estamos empezando a mapear con este nivel de detalle.`,
+    sources: [
+      { name: "Harvard T.H. Chan School of Public Health — Tree nuts linked to lower diabetes risk (2026)", url: "https://hsph.harvard.edu/news/tree-nuts-linked-to-lower-diabetes-risk/" },
+      { name: "News-Medical.net — Tree nut consumption linked to healthier gut microbiome and lower type 2 diabetes risk (2026)", url: "https://www.news-medical.net/news/20261216/Tree-nut-consumption-linked-to-healthier-gut-microbiome-and-and-lower-type-2-diabetes-risk.aspx" },
+      { name: "BMJ Group — Regular tree nut intake linked to particular gut microbes and lower type 2 diabetes risk (2026)", url: "https://bmjgroup.com/regular-tree-nut-intake-linked-to-particular-gut-microbes-and-lower-type-2-diabetes-risk/" },
+    ],
+  },
+  {
     slug: "dieta-vegetal-calidad-ultraprocesados-corazon-2026",
     title: "Calidad de la dieta vs. ultraprocesados: lo que un nuevo estudio de Harvard encontró sobre tu corazón",
     excerpt:
